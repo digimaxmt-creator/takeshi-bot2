@@ -1,0 +1,19 @@
+[
+  {
+    "horario": "10:10",
+    "mensagens": [
+      {
+        "texto": "Bom dia a Todos",
+        "imagem": "https://drive.google.com/uc?id=1Y2aSXghosz_LqlGQuuFrWV7i6PXpkAFK&export=download",
+        "incluirContato": false,
+        "contatoNome": "",
+        "contatoNumero": ""
+      }
+    ],
+    "destino": [
+      "120363260732490961@g.us",
+      "120363275762645263@g.us"
+    ],
+    "diario": true
+  }
+]
